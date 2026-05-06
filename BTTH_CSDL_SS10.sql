@@ -20,7 +20,7 @@ create table Vitals_Logs(
 
 -- Tạo một Composite Index
 create index idx_patient_recordTime
-on Vitals_Logs(patient_id,record_time);
+on Vitals_Logs(patient_id,record_time desc);
 
 -- Xây dựng Dashboard hiển thị
 -- 1 Tao 1 bang view luu thoi gian moi nhat
